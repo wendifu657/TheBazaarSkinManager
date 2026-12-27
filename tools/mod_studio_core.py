@@ -206,6 +206,66 @@ def _adapter_for_target(target: dict) -> AdapterRecord:
     return adapter
 
 
+def validate_imported_pack(root: Path) -> list[str]:
+    """Normalize build-specific data in a private extraction, then run strict validation."""
+    path = root / "mod.json"
+    manifest = _read_json(path)
+    target = manifest.get("target") or {}
+    adapter = adapter_registry().find(
+        target.get("hero") or "", target.get("skin") or ""
+    )
+    claim = manifest.get("adapter") or {}
+    if (
+        not adapter
+        or claim.get("id") != adapter.adapter_id
+        or claim.get("version") != adapter.adapter_version
+    ):
+        return validate_pack(root)
+
+    # Never take a target path, asset identity or accepted file hash from a skin.
+    templates = {r["slot"]: r for r in adapter.payload["visual_replacements"]}
+    changed = False
+    for entry in manifest.get("visual_replacements") or []:
+        template = templates.get(entry.get("slot"))
+        if not template:
+            continue
+        for field in ("deployment", "additional_deployments"):
+            original, current = entry.get(field), template.get(field)
+            if not original or not current or original == current:
+                continue
+            before = [original] if field == "deployment" else original
+            after = [current] if field == "deployment" else current
+            if (
+                isinstance(before, list)
+                and len(before) == len(after)
+                and all(_same_resource(a, b) for a, b in zip(before, after))
+            ):
+                entry[field] = deepcopy(current)
+                changed = True
+    if changed:
+        _write_json(path, manifest)
+    return validate_pack(root)
+
+
+def _same_resource(old: dict, current: dict) -> bool:
+    if not isinstance(old, dict) or not isinstance(current, dict):
+        return False
+    fields = {"unity_version", "supported_original_sha256"}
+    hashes = old.get("supported_original_sha256")
+    return (
+        isinstance(hashes, list)
+        and bool(hashes)
+        and all(
+            isinstance(h, str) and h in current.get("supported_original_sha256", [])
+            for h in hashes
+        )
+        and isinstance(old.get("unity_version"), str)
+        and bool(re.fullmatch(r"\d+\.\d+\.\d+[abfp]\d+", old["unity_version"]))
+        and {k: v for k, v in old.items() if k not in fields}
+        == {k: v for k, v in current.items() if k not in fields}
+    )
+
+
 def _visual_template_map(target: dict) -> dict[str, dict]:
     manifest = _adapter_for_target(target).payload
     return {
@@ -1047,7 +1107,7 @@ class StudioWorkspace:
             _safe_extract(archive, extracted)
             pack_root = _single_pack_root(extracted)
             if pack_root is not None:
-                errors = validate_pack(pack_root)
+                errors = validate_imported_pack(pack_root)
                 if errors:
                     raise ValueError("Invalid complete pack: " + "; ".join(errors))
                 preserved_state = self.state_path

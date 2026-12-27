@@ -14,7 +14,7 @@ from mod_studio_core import (
     _safe_extract,
     _single_pack_root,
     spine_targets,
-    validate_pack,
+    validate_imported_pack,
 )
 from spine_scene_scale import SpineBindingScale
 from v2_paths import DATA, GAME, LIBRARY, require_sandbox
@@ -208,7 +208,7 @@ class Studio:
             root = _single_pack_root(Path(tmp))
             if not root:
                 raise ValueError("请选择包含 mod.json 的完整皮肤包。")
-            errors = validate_pack(root)
+            errors = validate_imported_pack(root)
             if errors:
                 raise ValueError(" / ".join(errors))
             pack = StudioWorkspace(root, StudioWorkspace._state_from_pack(root))
@@ -216,7 +216,7 @@ class Studio:
             if animation.get("mode") == "spine":
                 animation["profile_v2"] = self.scale.profile(animation, pack.state["target"])
                 self.scale.plan(animation, pack.state["target"], pack.state["target"])
-            pack.save()
+            pack.build_pack()
             copytree(root, folder)
         self.packs[folder.name] = StudioWorkspace.load(folder)
         return folder.name

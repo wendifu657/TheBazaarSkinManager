@@ -21,6 +21,7 @@ def test():
         root.update()
         children = app.slots.get_children()
         assert slot in children and not set(children) & app.studio.bindings.keys()
+        assert app.slots.item(slot, "values")[0] == "斯黛尔 · 默认皮肤"
         assert children[0].endswith("_01/A")
         app.slots.selection_set([slot, children[-1]])
         app.bind_button.invoke()

@@ -233,7 +233,7 @@ class Gallery:
             + " "
             + uid
             + " "
-            + " ".join(self.describe(k) for k, v in self.app.studio.bindings.items() if v == uid)
+            + " ".join(f"{self.describe(k)} {k}" for k, v in self.app.studio.bindings.items() if v == uid)
         )
         return query in text.casefold()
 

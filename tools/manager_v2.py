@@ -1,19 +1,24 @@
 """Portable 2.0 workspace, sandbox checks and Steam deployment."""
 
+import json
 import os
 import queue
+import re
 import sys
 import threading
 import tkinter as tk
 import traceback
+from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 
 import live_deploy
-from checks_ui import Checks
 from bazaar_skin_manager import MANAGER_VERSION
+from checks_ui import Checks
 from creator_ui import Creator
 from library_ui import Gallery, Settings
+from mod_studio_core import CATALOG_PATH, adapter_registry
 from PIL import Image, ImageTk
 from preview_page import Audition, Stage
 from scene_editor import SceneEditor
@@ -37,9 +42,40 @@ INK = "#142c3a"
 BG = "#eef3f5"
 
 
+@lru_cache(maxsize=1)
+def skin_names():
+    """Use the same adapter labels and default names as the original skin picker."""
+    catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8-sig"))
+    defaults = {
+        (h["id"], s["id"]): s["display_name"]
+        for h in catalog["heroes"]
+        for s in h.get("skins", [])
+    }
+    names = {}
+    for record in adapter_registry().records:
+        hero, skin = record.hero, record.skin
+        name = record.payload.get("display_name") or defaults.get((hero, skin), "")
+        name = re.sub(r"<br\s*/?>", "", name, flags=re.IGNORECASE)
+        name = re.sub(r"\s*（\d+/[A-Z]）$", "", name).strip()
+        if name == "默认":
+            name = "默认皮肤"
+        names[hero + "|" + skin] = name or skin.rsplit("_", 1)[-1]
+    counts = Counter((k.split("|")[0], v) for k, v in names.items())
+    for k, v in names.items():
+        if counts[k.split("|")[0], v] > 1:
+            names[k] = f"{v}（{k.rsplit('_', 1)[-1]}）"
+    return names
+
+
 def describe(slot):
-    hero, skin = slot.split("|")
-    return HERO.get(hero, hero) + "   " + skin.split("_")[-1]
+    hero, skin = slot.split("|", 1)
+    name = skin_names().get(slot) or skin.rsplit("_", 1)[-1]
+    return f"{HERO.get(hero, hero)} · {name}"
+
+
+def slot_order(slot):
+    hero, skin = slot.split("|", 1)
+    return HERO.get(hero, hero), skin
 
 
 class Window:
@@ -180,7 +216,7 @@ class Window:
         root.after_idle(self.settings.refresh_loader)
         self.workspace = main = tk.Frame(self.content, bg=BG)
         main.columnconfigure(0, weight=3, uniform="col")
-        main.columnconfigure(1, weight=4, uniform="col")
+        main.columnconfigure(1, weight=5, uniform="col")
         main.columnconfigure(2, weight=4, uniform="col")
         main.rowconfigure(0, weight=1)
         cards = []
@@ -230,12 +266,13 @@ class Window:
         self.bind_button.pack(side="left", expand=True, fill="x")
         self.unbind_button = ttk.Button(buttons, text="解除绑定", command=lambda: self.bind(False))
         self.unbind_button.pack(side="right", expand=True, fill="x", padx=(5, 0))
-        self.slots = self.table(middle, [("角色", 114), ("当前绑定", 153)], "extended")
+        self.slots = self.table(middle, [("角色 · 原版皮肤", 205), ("当前绑定", 127)], "extended")
         self.art = tk.Canvas(right, height=94, bg="#f1f6f7", highlightthickness=0)
         self.art.pack(fill="x")
         self.art.bind("<Configure>", lambda e: self.art.coords("art", e.width // 2, 47))
         self.title = self.label(right, "", 11, True)
-        self.title.pack(anchor="w", pady=(8, 4))
+        self.title.pack(anchor="w", fill="x", pady=(8, 4))
+        self.title.bind("<Configure>", lambda e: self.title.configure(wraplength=max(160, e.width - 6)))
         self.caption = self.label(right, "", 9)
         self.caption.pack(anchor="w")
         self.scene = ttk.Treeview(
@@ -248,7 +285,7 @@ class Window:
             self.scene.heading(col, text=label)
             self.scene.column(col, width=width, anchor="center", minwidth=45)
         self.label(right, "整套皮肤的站位参考", 9).pack(anchor="w")
-        self.refs = [None] + sorted(self.studio.targets, key=describe)
+        self.refs = [None] + sorted(self.studio.targets, key=slot_order)
         self.position = ttk.Combobox(
             right, state="readonly", values=["保留原包站位"] + [describe(k) for k in self.refs[1:]]
         )
@@ -413,7 +450,7 @@ class Window:
         adding = mode == "未绑定"
 
         def order(item):
-            return (adding and not item[1]["skin"].endswith("_01/A"), describe(item[0]))
+            return (adding and not item[1]["skin"].endswith("_01/A"), slot_order(item[0]))
 
         for slot, target in sorted(self.studio.targets.items(), key=order):
             bound = self.studio.bindings.get(slot)
@@ -505,7 +542,7 @@ class Window:
             self.open_editor.configure(state="disabled")
             return
         slot = self.slots.focus() if self.slots.focus() in chosen else chosen[0]
-        self.title.configure(text=describe(slot) + "   ·   " + str(len(chosen)) + " 个已选")
+        self.title.configure(text=f"{describe(slot)}   ·   {len(chosen)} 个已选")
         plan = self.studio.preview(self.name, slot)
         self.open_editor.configure(state="normal" if plan else "disabled")
         if not plan:

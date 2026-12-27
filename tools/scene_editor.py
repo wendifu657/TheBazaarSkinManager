@@ -176,7 +176,7 @@ class SceneEditor:
             self.studio.targets, key=lambda k: (not k.endswith("_01/A"), describe(k))
         )
         self.target = ttk.Combobox(
-            slots, values=[describe(k) for k in self.keys], width=18, state="readonly"
+            slots, values=[describe(k) for k in self.keys], width=25, state="readonly"
         )
         self.target.pack(side="left", expand=True, fill="x")
         chosen = app.slots.selection()

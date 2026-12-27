@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "vanessa-03b",
+  "adapter_version": 3,
+  "supported_builds": [
+    "26592248",
+    "27551845"
+  ],
+  "target": {
+    "game": "the-bazaar",
+    "hero": "Vanessa",
+    "skin": "Skin_VAN_03/B",
+    "skin_name_contains": "VAN_03b"
+  },
+  "spine_deployment": {
+    "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_van_03_assets_all.bundle",
+    "prefix": "Skin_VAN_03b",
+    "unity_version": "6000.3.27f2",
+    "supported_original_sha256": [
+      "33a82550e5a959030a540b624644356352761660201aa9f04fed20cf2a75d9ed",
+      "21cd9439e49f6dd10c2bbd6dbc705249ea25cf8e7fccb69dd47aa0469901a55d"
+    ]
+  },
+  "verified_bundle_hashes": {
+    "thebazaar_data/streamingassets/aa/standalonewindows64/skin_van_03_assets_all.bundle": [
+      "33a82550e5a959030a540b624644356352761660201aa9f04fed20cf2a75d9ed",
+      "21cd9439e49f6dd10c2bbd6dbc705249ea25cf8e7fccb69dd47aa0469901a55d"
+    ]
+  },
+  "visual_replacements": [
+    {
+      "slot": "portrait_gameplay",
+      "pixels_per_unit": 256,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_VAN_03b_Portrait"
+      ]
+    },
+    {
+      "slot": "portrait_background",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": []
+    },
+    {
+      "slot": "portrait_small",
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_VAN_03b_Portrait"
+      ]
+    },
+    {
+      "slot": "store_image",
+      "match_names": [
+        "Skin_VAN_03b_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_van_03_assets_all.bundle",
+        "asset_name": "Skin_VAN_03b_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "33a82550e5a959030a540b624644356352761660201aa9f04fed20cf2a75d9ed",
+          "21cd9439e49f6dd10c2bbd6dbc705249ea25cf8e7fccb69dd47aa0469901a55d"
+        ]
+      }
+    },
+    {
+      "slot": "marketplace_list",
+      "match_names": [
+        "Skin_VAN_03b_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_van_03_assets_all.bundle",
+        "asset_name": "Skin_VAN_03b_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "33a82550e5a959030a540b624644356352761660201aa9f04fed20cf2a75d9ed",
+          "21cd9439e49f6dd10c2bbd6dbc705249ea25cf8e7fccb69dd47aa0469901a55d"
+        ]
+      }
+    },
+    {
+      "slot": "marketplace_details",
+      "match_names": [
+        "Skin_VAN_03b_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_van_03_assets_all.bundle",
+        "asset_name": "Skin_VAN_03b_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "33a82550e5a959030a540b624644356352761660201aa9f04fed20cf2a75d9ed",
+          "21cd9439e49f6dd10c2bbd6dbc705249ea25cf8e7fccb69dd47aa0469901a55d"
+        ]
+      }
+    },
+    {
+      "slot": "collection_list",
+      "match_names": [
+        "Skin_VAN_03b_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_van_03_assets_all.bundle",
+        "asset_name": "Skin_VAN_03b_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "33a82550e5a959030a540b624644356352761660201aa9f04fed20cf2a75d9ed",
+          "21cd9439e49f6dd10c2bbd6dbc705249ea25cf8e7fccb69dd47aa0469901a55d"
+        ]
+      }
+    },
+    {
+      "slot": "collection_details",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_VAN_03b_Base_P"
+      ]
+    },
+    {
+      "slot": "daily_weekly",
+      "match_names": [
+        "Skin_VAN_03b_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_van_03_assets_all.bundle",
+        "asset_name": "Skin_VAN_03b_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "33a82550e5a959030a540b624644356352761660201aa9f04fed20cf2a75d9ed",
+          "21cd9439e49f6dd10c2bbd6dbc705249ea25cf8e7fccb69dd47aa0469901a55d"
+        ]
+      }
+    },
+    {
+      "slot": "standing_overlay",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_VAN_03b_Base_P",
+        "Skin_VAN_03b_SE_P",
+        "Skin_VAN_03b_SkeletonData",
+        "Skin_VAN_03b_UI_Base_P"
+      ]
+    }
+  ],
+  "audio_template_ref": "hero-standard-v1",
+  "authoring_recipe": {
+    "id": "deterministic-raster-v1",
+    "version": 2,
+    "inherits_adapter": "dooley-default",
+    "overrides": {
+      "foreground": {
+        "transparent_lassos": null,
+        "cast_shadow_lasso": null
+      },
+      "outputs": {
+        "hero_select": {
+          "size": [
+            512,
+            512
+          ]
+        }
+      }
+    }
+  },
+  "display_name": "绯红之刃瓦内莎B（03/B）"
+}

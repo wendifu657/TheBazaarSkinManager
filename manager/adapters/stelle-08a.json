@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "stelle-08a",
+  "adapter_version": 2,
+  "supported_builds": [
+    "26592248",
+    "27551845"
+  ],
+  "target": {
+    "game": "the-bazaar",
+    "hero": "Stelle",
+    "skin": "Skin_STE_08/A",
+    "skin_name_contains": "STE_08a"
+  },
+  "spine_deployment": {
+    "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_ste_08_assets_all.bundle",
+    "prefix": "Skin_STE_08a",
+    "unity_version": "6000.3.27f2",
+    "supported_original_sha256": [
+      "8230cfd405c75d81a5691c660f672d4bafeb123c84369a79a5e329e56f71acb8",
+      "ab0b7946a25c11de514ea84c293d721adc68cd072e495e2e2bffef731e212c36"
+    ]
+  },
+  "verified_bundle_hashes": {
+    "thebazaar_data/streamingassets/aa/standalonewindows64/skin_ste_08_assets_all.bundle": [
+      "8230cfd405c75d81a5691c660f672d4bafeb123c84369a79a5e329e56f71acb8",
+      "ab0b7946a25c11de514ea84c293d721adc68cd072e495e2e2bffef731e212c36"
+    ]
+  },
+  "visual_replacements": [
+    {
+      "slot": "portrait_gameplay",
+      "pixels_per_unit": 256,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_08a_Portrait"
+      ]
+    },
+    {
+      "slot": "portrait_background",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": []
+    },
+    {
+      "slot": "portrait_small",
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_08a_Portrait"
+      ]
+    },
+    {
+      "slot": "collection_details",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_08a_Base_P"
+      ]
+    },
+    {
+      "slot": "standing_overlay",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_08a_Base_P",
+        "Skin_STE_08a_SE_P",
+        "Skin_STE_08a_SkeletonData",
+        "Skin_STE_08a_UI_Base_P"
+      ]
+    }
+  ],
+  "audio_template_ref": "hero-standard-v1",
+  "authoring_recipe": {
+    "id": "deterministic-raster-v1",
+    "version": 2,
+    "inherits_adapter": "dooley-default",
+    "overrides": {
+      "foreground": {
+        "transparent_lassos": null,
+        "cast_shadow_lasso": null
+      },
+      "outputs": {
+        "hero_select": {
+          "size": [
+            512,
+            512
+          ]
+        }
+      }
+    }
+  },
+  "display_name": "大佬斯黛尔（08/A）"
+}

@@ -1,0 +1,9 @@
+VSVersionInfo(
+ ffi=FixedFileInfo(filevers=(2,0,0,0),prodvers=(2,0,0,0),mask=0x3f,flags=2,OS=0x40004,fileType=1,subtype=0,date=(0,0)),
+ kids=[StringFileInfo([StringTable('080404B0',[
+   StringStruct('FileDescription','大巴扎皮肤管理器'),
+   StringStruct('ProductName','大巴扎皮肤管理器'),
+   StringStruct('FileVersion','2.0.0.0'),
+   StringStruct('ProductVersion','2.0.0'),
+   StringStruct('OriginalFilename','大巴扎皮肤管理器.exe')])]),
+   VarFileInfo([VarStruct('Translation',[2052,1200])])])

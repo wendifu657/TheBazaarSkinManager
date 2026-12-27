@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "pygmalien-22a",
+  "adapter_version": 3,
+  "supported_builds": [
+    "26592248",
+    "27551845"
+  ],
+  "target": {
+    "game": "the-bazaar",
+    "hero": "Pygmalien",
+    "skin": "Skin_PYG_22/A",
+    "skin_name_contains": "PYG_22a"
+  },
+  "spine_deployment": {
+    "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_22_assets_all.bundle",
+    "prefix": "Skin_PYG_22a",
+    "unity_version": "6000.3.27f2",
+    "supported_original_sha256": [
+      "e649d345e3e8b7dcdc4c54dd63562034f04ec18de7c3e395e4a2ba7104795bf9",
+      "eaed3cda6434baae6b73f6a6ba5817d4cb120b255efaa6b4086bd78149146fc2"
+    ]
+  },
+  "verified_bundle_hashes": {
+    "thebazaar_data/streamingassets/aa/standalonewindows64/skin_pyg_22_assets_all.bundle": [
+      "e649d345e3e8b7dcdc4c54dd63562034f04ec18de7c3e395e4a2ba7104795bf9",
+      "eaed3cda6434baae6b73f6a6ba5817d4cb120b255efaa6b4086bd78149146fc2"
+    ]
+  },
+  "visual_replacements": [
+    {
+      "slot": "portrait_gameplay",
+      "pixels_per_unit": 256,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_22a_Portrait"
+      ]
+    },
+    {
+      "slot": "portrait_background",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": []
+    },
+    {
+      "slot": "portrait_small",
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_22a_Portrait"
+      ]
+    },
+    {
+      "slot": "store_image",
+      "match_names": [
+        "Skin_PYG_22a_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_22_assets_all.bundle",
+        "asset_name": "Skin_PYG_22a_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "e649d345e3e8b7dcdc4c54dd63562034f04ec18de7c3e395e4a2ba7104795bf9",
+          "eaed3cda6434baae6b73f6a6ba5817d4cb120b255efaa6b4086bd78149146fc2"
+        ]
+      }
+    },
+    {
+      "slot": "marketplace_list",
+      "match_names": [
+        "Skin_PYG_22a_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_22_assets_all.bundle",
+        "asset_name": "Skin_PYG_22a_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "e649d345e3e8b7dcdc4c54dd63562034f04ec18de7c3e395e4a2ba7104795bf9",
+          "eaed3cda6434baae6b73f6a6ba5817d4cb120b255efaa6b4086bd78149146fc2"
+        ]
+      }
+    },
+    {
+      "slot": "marketplace_details",
+      "match_names": [
+        "Skin_PYG_22a_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_22_assets_all.bundle",
+        "asset_name": "Skin_PYG_22a_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "e649d345e3e8b7dcdc4c54dd63562034f04ec18de7c3e395e4a2ba7104795bf9",
+          "eaed3cda6434baae6b73f6a6ba5817d4cb120b255efaa6b4086bd78149146fc2"
+        ]
+      }
+    },
+    {
+      "slot": "collection_list",
+      "match_names": [
+        "Skin_PYG_22a_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_22_assets_all.bundle",
+        "asset_name": "Skin_PYG_22a_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "e649d345e3e8b7dcdc4c54dd63562034f04ec18de7c3e395e4a2ba7104795bf9",
+          "eaed3cda6434baae6b73f6a6ba5817d4cb120b255efaa6b4086bd78149146fc2"
+        ]
+      }
+    },
+    {
+      "slot": "collection_details",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_22a_Base_P"
+      ]
+    },
+    {
+      "slot": "daily_weekly",
+      "match_names": [
+        "Skin_PYG_22a_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_22_assets_all.bundle",
+        "asset_name": "Skin_PYG_22a_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "e649d345e3e8b7dcdc4c54dd63562034f04ec18de7c3e395e4a2ba7104795bf9",
+          "eaed3cda6434baae6b73f6a6ba5817d4cb120b255efaa6b4086bd78149146fc2"
+        ]
+      }
+    },
+    {
+      "slot": "standing_overlay",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_22a_Base_P",
+        "Skin_PYG_22a_SE_P",
+        "Skin_PYG_22a_SkeletonData",
+        "Skin_PYG_22a_UI_Base_P"
+      ]
+    }
+  ],
+  "audio_template_ref": "hero-standard-v1",
+  "authoring_recipe": {
+    "id": "deterministic-raster-v1",
+    "version": 2,
+    "inherits_adapter": "dooley-default",
+    "overrides": {
+      "foreground": {
+        "transparent_lassos": null,
+        "cast_shadow_lasso": null
+      },
+      "outputs": {
+        "hero_select": {
+          "size": [
+            512,
+            512
+          ]
+        }
+      }
+    }
+  },
+  "display_name": "高飞皮格马利翁（22/A）"
+}

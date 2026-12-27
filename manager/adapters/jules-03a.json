@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "jules-03a",
+  "adapter_version": 3,
+  "supported_builds": [
+    "26592248",
+    "27551845"
+  ],
+  "target": {
+    "game": "the-bazaar",
+    "hero": "Jules",
+    "skin": "Skin_JUL_03/A",
+    "skin_name_contains": "JUL_03a"
+  },
+  "spine_deployment": {
+    "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_jul_03_assets_all.bundle",
+    "prefix": "Skin_JUL_03a",
+    "unity_version": "6000.3.27f2",
+    "supported_original_sha256": [
+      "014a4e5ae9cf82c1df46ce7b80cf23020b04f8d53fff276e2af4920c4c3fee22",
+      "0b9278040c6a7ffe2092df890e71ce3f8b3665534138c0d767eb070cd14c7e7f"
+    ]
+  },
+  "verified_bundle_hashes": {
+    "thebazaar_data/streamingassets/aa/standalonewindows64/skin_jul_03_assets_all.bundle": [
+      "014a4e5ae9cf82c1df46ce7b80cf23020b04f8d53fff276e2af4920c4c3fee22",
+      "0b9278040c6a7ffe2092df890e71ce3f8b3665534138c0d767eb070cd14c7e7f"
+    ]
+  },
+  "visual_replacements": [
+    {
+      "slot": "portrait_gameplay",
+      "pixels_per_unit": 256,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_JUL_03a_Portrait"
+      ]
+    },
+    {
+      "slot": "portrait_background",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": []
+    },
+    {
+      "slot": "portrait_small",
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_JUL_03a_Portrait"
+      ]
+    },
+    {
+      "slot": "store_image",
+      "match_names": [
+        "Skin_JUL_03a_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_jul_03_assets_all.bundle",
+        "asset_name": "Skin_JUL_03a_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "014a4e5ae9cf82c1df46ce7b80cf23020b04f8d53fff276e2af4920c4c3fee22",
+          "0b9278040c6a7ffe2092df890e71ce3f8b3665534138c0d767eb070cd14c7e7f"
+        ]
+      }
+    },
+    {
+      "slot": "marketplace_list",
+      "match_names": [
+        "Skin_JUL_03a_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_jul_03_assets_all.bundle",
+        "asset_name": "Skin_JUL_03a_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "014a4e5ae9cf82c1df46ce7b80cf23020b04f8d53fff276e2af4920c4c3fee22",
+          "0b9278040c6a7ffe2092df890e71ce3f8b3665534138c0d767eb070cd14c7e7f"
+        ]
+      }
+    },
+    {
+      "slot": "marketplace_details",
+      "match_names": [
+        "Skin_JUL_03a_StoreImage"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_jul_03_assets_all.bundle",
+        "asset_name": "Skin_JUL_03a_StoreImage",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          2048,
+          2048
+        ],
+        "supported_original_sha256": [
+          "014a4e5ae9cf82c1df46ce7b80cf23020b04f8d53fff276e2af4920c4c3fee22",
+          "0b9278040c6a7ffe2092df890e71ce3f8b3665534138c0d767eb070cd14c7e7f"
+        ]
+      }
+    },
+    {
+      "slot": "collection_list",
+      "match_names": [
+        "Skin_JUL_03a_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_jul_03_assets_all.bundle",
+        "asset_name": "Skin_JUL_03a_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "014a4e5ae9cf82c1df46ce7b80cf23020b04f8d53fff276e2af4920c4c3fee22",
+          "0b9278040c6a7ffe2092df890e71ce3f8b3665534138c0d767eb070cd14c7e7f"
+        ]
+      }
+    },
+    {
+      "slot": "collection_details",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_JUL_03a_Base_P"
+      ]
+    },
+    {
+      "slot": "daily_weekly",
+      "match_names": [
+        "Skin_JUL_03a_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_jul_03_assets_all.bundle",
+        "asset_name": "Skin_JUL_03a_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "014a4e5ae9cf82c1df46ce7b80cf23020b04f8d53fff276e2af4920c4c3fee22",
+          "0b9278040c6a7ffe2092df890e71ce3f8b3665534138c0d767eb070cd14c7e7f"
+        ]
+      }
+    },
+    {
+      "slot": "standing_overlay",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_JUL_03a_Base_P",
+        "Skin_JUL_03a_SE_P",
+        "Skin_JUL_03a_SkeletonData",
+        "Skin_JUL_03a_UI_Base_P"
+      ]
+    }
+  ],
+  "audio_template_ref": "hero-standard-v1",
+  "authoring_recipe": {
+    "id": "deterministic-raster-v1",
+    "version": 2,
+    "inherits_adapter": "dooley-default",
+    "overrides": {
+      "foreground": {
+        "transparent_lassos": null,
+        "cast_shadow_lasso": null
+      },
+      "outputs": {
+        "hero_select": {
+          "size": [
+            512,
+            512
+          ]
+        }
+      }
+    }
+  },
+  "display_name": "品味非凡 朱尔斯（03/A）"
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "stelle-13a",
+  "adapter_version": 2,
+  "supported_builds": [
+    "26592248",
+    "27551845"
+  ],
+  "target": {
+    "game": "the-bazaar",
+    "hero": "Stelle",
+    "skin": "Skin_STE_13/A",
+    "skin_name_contains": "STE_13a"
+  },
+  "spine_deployment": {
+    "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_ste_13_assets_all.bundle",
+    "prefix": "Skin_STE_13a",
+    "unity_version": "6000.3.27f2",
+    "supported_original_sha256": [
+      "74603a72bf724c12442b318632ffbeb5a24fadd6ecf7dceb06460fd8b246c599",
+      "065c37a88f323414a30f8b166aa4bc1f4b8d27e4923b693dd6f09f2308356edb"
+    ]
+  },
+  "verified_bundle_hashes": {
+    "thebazaar_data/streamingassets/aa/standalonewindows64/skin_ste_13_assets_all.bundle": [
+      "74603a72bf724c12442b318632ffbeb5a24fadd6ecf7dceb06460fd8b246c599",
+      "065c37a88f323414a30f8b166aa4bc1f4b8d27e4923b693dd6f09f2308356edb"
+    ]
+  },
+  "visual_replacements": [
+    {
+      "slot": "portrait_gameplay",
+      "pixels_per_unit": 256,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_13a_Portrait"
+      ]
+    },
+    {
+      "slot": "portrait_background",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": []
+    },
+    {
+      "slot": "portrait_small",
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_13a_Portrait"
+      ]
+    },
+    {
+      "slot": "collection_list",
+      "match_names": [
+        "Skin_STE_13a_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_ste_13_assets_all.bundle",
+        "asset_name": "Skin_STE_13a_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "74603a72bf724c12442b318632ffbeb5a24fadd6ecf7dceb06460fd8b246c599",
+          "065c37a88f323414a30f8b166aa4bc1f4b8d27e4923b693dd6f09f2308356edb"
+        ]
+      }
+    },
+    {
+      "slot": "collection_details",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_13a_Base_P"
+      ]
+    },
+    {
+      "slot": "daily_weekly",
+      "match_names": [
+        "Skin_STE_13a_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_ste_13_assets_all.bundle",
+        "asset_name": "Skin_STE_13a_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "74603a72bf724c12442b318632ffbeb5a24fadd6ecf7dceb06460fd8b246c599",
+          "065c37a88f323414a30f8b166aa4bc1f4b8d27e4923b693dd6f09f2308356edb"
+        ]
+      }
+    },
+    {
+      "slot": "standing_overlay",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_STE_13a_Base_P",
+        "Skin_STE_13a_SE_P",
+        "Skin_STE_13a_SkeletonData",
+        "Skin_STE_13a_UI_Base_P"
+      ]
+    }
+  ],
+  "audio_template_ref": "hero-standard-v1",
+  "authoring_recipe": {
+    "id": "deterministic-raster-v1",
+    "version": 2,
+    "inherits_adapter": "dooley-default",
+    "overrides": {
+      "foreground": {
+        "transparent_lassos": null,
+        "cast_shadow_lasso": null
+      },
+      "outputs": {
+        "hero_select": {
+          "size": [
+            512,
+            512
+          ]
+        }
+      }
+    }
+  },
+  "display_name": "渗透者斯黛尔（13/A）"
+}

@@ -1,0 +1,7 @@
+Pillow==12.3.0
+PyInstaller==6.21.0
+UnityPy==1.25.2
+archspec==0.2.7
+miniaudio==1.73
+PyNaCl==1.6.2
+pefile==2024.8.26

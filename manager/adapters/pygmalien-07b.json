@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "pygmalien-07b",
+  "adapter_version": 3,
+  "supported_builds": [
+    "26592248",
+    "27551845"
+  ],
+  "target": {
+    "game": "the-bazaar",
+    "hero": "Pygmalien",
+    "skin": "Skin_PYG_07/B",
+    "skin_name_contains": "PYG_07b"
+  },
+  "spine_deployment": {
+    "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_07_assets_all.bundle",
+    "prefix": "Skin_PYG_07b",
+    "unity_version": "6000.3.27f2",
+    "supported_original_sha256": [
+      "0077616e1ee0dc66ee1d4912161beaa0a8f46c5dcf6172615fc7c2ea8005ee7e",
+      "2f6d4a1fd56bae6f2e204a9b156ebe37cf581c8d9d861d3b09e083f354969da4"
+    ]
+  },
+  "verified_bundle_hashes": {
+    "thebazaar_data/streamingassets/aa/standalonewindows64/skin_pyg_07_assets_all.bundle": [
+      "0077616e1ee0dc66ee1d4912161beaa0a8f46c5dcf6172615fc7c2ea8005ee7e",
+      "2f6d4a1fd56bae6f2e204a9b156ebe37cf581c8d9d861d3b09e083f354969da4"
+    ]
+  },
+  "visual_replacements": [
+    {
+      "slot": "portrait_gameplay",
+      "pixels_per_unit": 256,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_07b_Portrait"
+      ]
+    },
+    {
+      "slot": "portrait_background",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": []
+    },
+    {
+      "slot": "portrait_small",
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_07b_Portrait"
+      ]
+    },
+    {
+      "slot": "collection_list",
+      "match_names": [
+        "Skin_PYG_07b_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_07_assets_all.bundle",
+        "asset_name": "Skin_PYG_07b_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "0077616e1ee0dc66ee1d4912161beaa0a8f46c5dcf6172615fc7c2ea8005ee7e",
+          "2f6d4a1fd56bae6f2e204a9b156ebe37cf581c8d9d861d3b09e083f354969da4"
+        ]
+      }
+    },
+    {
+      "slot": "collection_details",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_07b_Base_P"
+      ]
+    },
+    {
+      "slot": "daily_weekly",
+      "match_names": [
+        "Skin_PYG_07b_PreviewCollection_TUI"
+      ],
+      "deployment": {
+        "mode": "preload_unity_texture2d",
+        "target": "TheBazaar_Data/StreamingAssets/aa/StandaloneWindows64/skin_pyg_07_assets_all.bundle",
+        "asset_name": "Skin_PYG_07b_PreviewCollection_TUI",
+        "unity_version": "6000.3.27f2",
+        "target_size": [
+          512,
+          512
+        ],
+        "supported_original_sha256": [
+          "0077616e1ee0dc66ee1d4912161beaa0a8f46c5dcf6172615fc7c2ea8005ee7e",
+          "2f6d4a1fd56bae6f2e204a9b156ebe37cf581c8d9d861d3b09e083f354969da4"
+        ]
+      }
+    },
+    {
+      "slot": "standing_overlay",
+      "direct_only": true,
+      "match_mode": "exact",
+      "match_names": [
+        "Skin_PYG_07b_Base_P",
+        "Skin_PYG_07b_SE_P",
+        "Skin_PYG_07b_SkeletonData",
+        "Skin_PYG_07b_UI_Base_P"
+      ]
+    }
+  ],
+  "audio_template_ref": "hero-standard-v1",
+  "authoring_recipe": {
+    "id": "deterministic-raster-v1",
+    "version": 2,
+    "inherits_adapter": "dooley-default",
+    "overrides": {
+      "foreground": {
+        "transparent_lassos": null,
+        "cast_shadow_lasso": null
+      },
+      "outputs": {
+        "hero_select": {
+          "size": [
+            512,
+            512
+          ]
+        }
+      }
+    }
+  },
+  "display_name": "贾巴利吟游诗人皮格马利翁B（07/B）"
+}

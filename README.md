@@ -4,6 +4,17 @@
 
 **[下载最新版 BazaarSkinManager.exe](https://github.com/wendifu657/TheBazaarSkinManager/releases/latest/download/BazaarSkinManager.exe)**　·　[查看版本说明](https://github.com/wendifu657/TheBazaarSkinManager/releases/latest)
 
+## 皮肤包下载
+
+[第一期皮肤包与导入说明](https://github.com/wendifu657/TheBazaarSkinManager/releases/tag/skins-01)。下载所需的 ZIP 文件，在「皮肤库」点击「导入 ZIP」，无需解压。金龙支持点击、最后一命、战斗胜利和战斗失败四种动态头像交互。
+
+| 皮肤 | 下载 | 语音条数 | 文件大小 |
+| --- | --- | ---: | ---: |
+| 金色威信·璐米欧儿（动态头像） | [Lumiore-Gold.zip](https://github.com/wendifu657/TheBazaarSkinManager/releases/download/skins-01/Lumiore-Gold.zip) | 39 | 33.1 MiB |
+| Filene · 白霜龙人 | [Filene.zip](https://github.com/wendifu657/TheBazaarSkinManager/releases/download/skins-01/Filene.zip) | 35 | 8.0 MiB |
+| Sekka · 命定之狐 | [Sekka.zip](https://github.com/wendifu657/TheBazaarSkinManager/releases/download/skins-01/Sekka.zip) | 35 | 22.1 MiB |
+| Spinaria · 秘仪守护者 | [Spinaria.zip](https://github.com/wendifu657/TheBazaarSkinManager/releases/download/skins-01/Spinaria.zip) | 35 | 9.1 MiB |
+
 ## 首次使用
 
 1. 先通过 Steam 安装游戏。2.0.0 适配游戏构建号 **27551845**。如果用过其他管理器，请先取消旧部署，确保游戏资源完整。
@@ -28,4 +39,4 @@
 - [构建说明](docs/build.md)列出了开发环境、依赖、编译和测试步骤。
 - [下载源码 ZIP](https://github.com/wendifu657/TheBazaarSkinManager/archive/refs/heads/main.zip) 可获取当前 main 分支中的源码。普通玩家请使用页面顶部的程序下载链接。
 
-这是玩家制作的非官方工具。皮肤包需自行准备。
+这是玩家制作的非官方工具。程序和皮肤包分开下载。
